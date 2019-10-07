@@ -14,7 +14,7 @@ Will return a specific flight based on its `id`. If no flight found, it will ret
 
 `http://localhost:8080/flight/`
 
-Will create a flight in the database if all elements from the list bellow is provided : 
+Will create a flight in the database if all elements from the list below are provided : 
 * **airline**: Airline of the flight
 * **number**: flight's number
 * **departureAirport**: Departure airport of the flight
