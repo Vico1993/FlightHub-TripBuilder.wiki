@@ -8,7 +8,7 @@ Will return all flights in the database
 
 `http://localhost:8080/flight/{id:\d+}`
 
-Will return a specific flight based on its id. If no flight found, it will return an empty JSON.
+Will return a specific flight based on its `id`. If no flight found, it will return an empty JSON.
 
 ## POST 
 
